@@ -1,32 +1,42 @@
 ---
-title: Piping Designer
+title: Electrical Engineer
 location: 20329 SH 249 Houston TX 77070
-department: Mechanical
+department: Electrical
 active: true
 description: >-
+  TKE Engineering and Design is a mid-sized consulting engineering firm that has
+  been serving the Oil & Gas industry for over 30 years. TKE provides
+  comprehensive engineering and design services for projects across the United
+  States. We are currently looking to expand our team with an electrical
+  engineer who has experience in natural gas facilities, such as meter sites and
+  compressor stations.
+
+
+  *** FLEXIBLE FRIDAYS*** Half Day Friday's if you meet your 40 hrs. for the week.
+
+
   Responsibilities:
 
-  • Prepare and revise piping drawings, including plans, elevations, sections, details, and isometric drawings for compressor stations, meter stations, and related facilities.
+  • Design medium- and low-voltage switchgear, MCCs, PLC panels, UPS systems, and instrumentation systems.
 
-  • Assist with developing piping layouts and design solutions in coordination with engineers and senior designers.
+  • Perform station load calculations, cable sizing, voltage drop calculations, and conduit fill calculations.
 
-  • Interpret P&IDs, equipment layouts, vendor information, and engineering markups to produce accurate drawings.
+  • Develop MCC wiring schematics, one-line diagrams, electrical plans, grounding plans, conduit routing, and    installation details.
 
-  • Develop detailed drawings with proper dimensions, annotations, callouts, and design information required for complete project packages.
+  • Perform lighting design and PCR/auxiliary building layouts.
 
-  • Coordinate with engineering and other design disciplines to ensure drawings meet project requirements and company standards.
+  • Conduct ETAP arc flash studies and other electrical power system analyses.
 
-  • Interpret and work from P&IDs and verify accuracy against models
+  • Prepare and revise electrical engineering drawings using AutoCAD.
 
-  • Develop 3D piping models and layouts for compressor stations and meter sites
+  • Support equipment selection, procurement, vendor coordination, and construction activities.
+
+  • Ensure designs comply with applicable electrical codes, standards, and project specifications.
 requirements:
-  - "3-5 years of design experience "
-  - Proficient in AutoCAD; experience with CadWorx, Navisworks and Recap is a
-    plus.
-  - Experience developing piping layouts and design drawings for compressor
-    stations, meter stations, or similar oil and gas projects a plus
-  - Ability to comprehend and interpret drawing packages, design deliverables,
-    and technical documentation.
-  - Strong attention to detail
-  - Ability to successfully complete a CAD skills assessment
+  - "3-5 years of electrical engineering experience "
+  - Bachelor's Degree in Electrical Engineering or similar degree
+  - Experience in the midstream oil and gas industry, including meter sites and
+    compressor stations.
+  - Experience with electrical power distribution, PLC panel design a plus
+  - Professional Engineer (PE) license is a plus.
 ---
